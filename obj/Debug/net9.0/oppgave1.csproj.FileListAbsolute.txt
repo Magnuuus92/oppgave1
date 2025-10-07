@@ -1,0 +1,14 @@
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\bin\Debug\net9.0\oppgave1.exe
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\bin\Debug\net9.0\oppgave1.deps.json
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\bin\Debug\net9.0\oppgave1.runtimeconfig.json
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\bin\Debug\net9.0\oppgave1.dll
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\bin\Debug\net9.0\oppgave1.pdb
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.AssemblyInfoInputs.cache
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.AssemblyInfo.cs
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.csproj.CoreCompileInputs.cache
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.dll
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\refint\oppgave1.dll
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.pdb
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\oppgave1.genruntimeconfig.cache
+C:\Users\MMSor\Desktop\kodemappe-prosjekter\c#\modul1\oppgave1\obj\Debug\net9.0\ref\oppgave1.dll
